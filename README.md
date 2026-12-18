@@ -9,7 +9,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-源码-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/shiraijikuu/camera-watermark)
 
 > 相机照片水印工具的网页版（渐进式网页应用）：无需 Mac / 开发者账号 / 上架，浏览器"添加到主屏幕"即像原生 App 一样全屏、带图标、可离线使用。
-> 作者：**shiraijikuu**　|　协议：MIT
+> 作者：**shiraijikuu**　|　协议：核心 PolyForm NC 1.0.0；模板数据与历史版本 MIT（见 [LICENSE-SCOPE.md](./LICENSE-SCOPE.md)）；产出作品可商用（见 [COMMERCIAL-WORK-PERMISSION.md](./COMMERCIAL-WORK-PERMISSION.md)）
 
 **Live / 在线地址：** https://shiraijikuu.github.io/camera-watermark-pwa/
 
@@ -30,10 +30,15 @@
 
 ## 站点结构与维护 / Structure & maintenance
 - `index.html` — 应用内核（与桌面/移动端同源，改一处需同步各端）
+- `templates/` — MIT 授权的内置模板数据（画框、文字预设），渲染逻辑仍在内核中
 - `manifest.json` / `sw.js` / `icons/` — PWA 清单、Service Worker、图标
-- `presets/` — 品牌 logo 等离线素材
+- `presets/` — 品牌 logo 等离线素材（第三方商标/素材，授权见 LICENSE-SCOPE.md）
 - 更新站点 = 改动后 push `main`（GitHub Pages 自动部署，约 1 分钟）；改了静态资源记得把 `sw.js` 顶部 `CACHE` 版本号 +1 强制刷新离线缓存
 - 详细部署与 iOS 说明见仓库内 `PWA部署与iOS使用说明.md`
 
 ## 许可 / License
-MIT
+
+- 当前自研核心代码：[PolyForm Noncommercial License 1.0.0](./LICENSE)。
+- `templates/` 模板数据、公开模板规范，以及许可证迁移前已发布的历史版本：[MIT License](./LICENSE-MIT)。
+- 使用本软件生成的照片/作品可用于商业摄影、客户交付、自媒体、电商等场景，详见 [COMMERCIAL-WORK-PERMISSION.md](./COMMERCIAL-WORK-PERMISSION.md)；该许可不覆盖软件核心代码本身的商业化。
+- 第三方品牌素材、依赖与商标保留各自权利，详见 [LICENSE-SCOPE.md](./LICENSE-SCOPE.md)。
